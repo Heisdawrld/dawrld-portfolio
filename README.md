@@ -45,3 +45,11 @@ Socials: [GitHub](https://github.com/Heisdawrld) · [Instagram](https://www.inst
   Click the floating cube for confetti. Type the Konami code (↑↑↓↓←→←→BA) anywhere
   to invert gravity.
 - `T` switches theme (VOID / ACID / EMBER), `M` toggles sound, `?` shows the shortcuts.
+
+## Deploy
+
+The project ships with `netlify.toml` (Next.js runtime, Node 22). Either:
+
+1. **Netlify UI** — app.netlify.com → *Add new site* → *Import an existing project* → pick the
+   `dawrld-portfolio` GitHub repo. Everything is auto-detected; hit deploy.
+2. **CLI** — `npx netlify-cli login`, then `npx netlify-cli deploy --build --prod`.
